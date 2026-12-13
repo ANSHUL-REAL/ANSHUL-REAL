@@ -71,6 +71,16 @@ Contact             : anshulnautiyal51@gmail.com
 
 ---
 
+## Featured build · Sentri
+
+I’m building **Sentri**, an Android privacy and security prototype, with **Pranav Ajit** as Team Ragnarok for the iQOO Builders Cup. The app uses the phone’s camera and local AI to flag possible hidden cameras. It also helps users review suspicious links, unfamiliar Wi-Fi and UPI payment QR codes.
+
+**Prototype findings.** All 11 automated tests passed, and the signed build launched on an Android emulator. In a small still-photo benchmark, the detector flagged 11 of 13 photos with visible cameras using closer crops. It also flagged 2 of 16 comparison photos. I’m focusing next on missed detections, false alerts and scan speed on physical phones.
+
+[Project website](https://anshul-real.github.io/sentri-website/) · [Source code](https://github.com/ANSHUL-REAL/sentri) · [Test findings and limitations](https://github.com/ANSHUL-REAL/sentri/blob/main/Sentri-3.8-Review.md) · [Report a bug](https://github.com/ANSHUL-REAL/sentri/issues/new)
+
+---
+
 ## Projects
 
 | Project | What it is | Repo |
