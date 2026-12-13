@@ -40,7 +40,6 @@ Hi, I’m Anshul, a student developer from Hyderabad who turns curiosity, coffee
 
 Right now, I’m getting better at clean code, understanding how real products are built, and turning “this would be a cool idea” into something that actually runs.
 
-Currently building: **[NotSudo Advisor](https://github.com/ashokDevs/notsudo-advisor)**, a dependency exploitability advisor that combines OSV data with code reachability analysis to prioritize real risk.
 
 ```txt
 Currently learning  : DSA, scalable applications, backend architecture, system design
