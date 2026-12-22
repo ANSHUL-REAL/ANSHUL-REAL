@@ -1,10 +1,20 @@
 # Hi, I’m Anshul.
 
-I’m a developer in Hyderabad. I built TrialTrace to follow an AI-generated answer back to the paper it came from. I also build developer tools and send patches upstream.
+I’m a student developer from Hyderabad. I build web apps, AI tools, and developer utilities, and I contribute fixes to open-source projects. I like getting a rough idea running and then figuring out what breaks, what’s slow, and what could be simpler.
 
-[Email](mailto:anshulnautiyal51@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anshul-nautiyal-42760236b/) · [Repositories](https://github.com/ANSHUL-REAL?tab=repositories)
+```text
+Building   Web apps, AI tools, devtools
+Learning   Backend and system design
+Open to    Internships and open source
+```
 
-## TrialTrace
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3B526F?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshul-nautiyal-42760236b/) [![Email](https://img.shields.io/badge/Email-69515A?style=flat-square&logo=gmail&logoColor=white)](mailto:anshulnautiyal51@gmail.com) [![GitHub repos](https://img.shields.io/badge/GitHub%20repos-394451?style=flat-square&logo=github&logoColor=white)](https://github.com/ANSHUL-REAL?tab=repositories)
+
+[Featured projects](#featured-projects) · [Open source](#open-source) · [GitHub stats](#github-stats)
+
+## Featured projects
+
+### TrialTrace
 
 **Solo personal project, built in my own time.** TrialTrace is a research workspace for comparing clinical trials. You can open the exact passage behind an answer, check it against the original paper, and export your review with citations.
 
@@ -13,6 +23,12 @@ I’m a developer in Hyderabad. I built TrialTrace to follow an AI-generated ans
 [![TrialTrace benchmark showing results for TrialTrace, vector retrieval, and the section-aware baseline across 1,224 questions](assets/trialtrace-benchmark.webp)](https://anshul-real.github.io/TrialTrace/#/benchmark)
 
 In my benchmark of **1,224 questions from 334 papers**, TrialTrace scored **76.88%** answer accuracy and the MiniLM vector baseline scored **60.05%**. Both used the same local Qwen3 4B model and received three passages per question.
+
+### Sentri
+
+**Android safety and privacy prototype**, co-built with Pranav Ajit for the iQOO Builders Cup. Sentri combines check-in reminders, UPI QR previews, suspicious-link review, and an experimental on-device room scan.
+
+[Product demo](https://anshul-real.github.io/sentri-website/) · [Signed Android build](https://github.com/ANSHUL-REAL/sentri/releases/tag/v3.8.1) · [Source](https://github.com/ANSHUL-REAL/sentri)
 
 ## Open source
 
@@ -34,11 +50,42 @@ I’ve also submitted patches to [Apache DataFusion](https://github.com/apache/d
 
 | Project | What I built |
 | --- | --- |
-| [Sentri](https://github.com/ANSHUL-REAL/sentri) | An Android safety and privacy prototype I co-built with Pranav Ajit for the iQOO Builders Cup. [Demo and signed build](https://anshul-real.github.io/sentri-website/) |
 | [moneypath](https://github.com/ANSHUL-REAL/moneypath) | A CLI that checks payment integration code. [npm](https://www.npmjs.com/package/moneypath) |
 | [Gitlyze](https://github.com/ANSHUL-REAL/gitlyze) | Paste a public JavaScript repo URL and get a readable ESLint report. [Live app](https://gitlyze-nine.vercel.app/) |
 | [FlowLang](https://github.com/ANSHUL-REAL/FlowLang) | A browser playground where you can inspect a small language’s tokens, syntax tree, and output. [Playground](https://flow-lang.vercel.app/) |
 | [WA Canvas](https://github.com/ANSHUL-REAL/wa-canvas) | A browser extension with local themes, privacy controls, and accessibility options for WhatsApp Web. |
+| [OnChainIn](https://github.com/ANSHUL-REAL/OnChainIn) | Event operations with Cardano-verified attendance and certificates. [IndiaCodex submission](https://github.com/IndiaCodex/IndiaCodex-2026/pull/10) |
+
+## Tech stack
+
+**Languages**
+![Python](https://img.shields.io/badge/Python-344760?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-344760?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-344760?style=flat-square&logo=javascript&logoColor=white) ![Go](https://img.shields.io/badge/Go-344760?style=flat-square&logo=go&logoColor=white)
+
+**Web & backend**
+![React](https://img.shields.io/badge/React-3B4F4A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-3B4F4A?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3B4F4A?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3B4F4A?style=flat-square&logo=postgresql&logoColor=white)
+
+**AI & tooling**
+![PyTorch](https://img.shields.io/badge/PyTorch-505065?style=flat-square&logo=pytorch&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-505065?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-505065?style=flat-square&logo=githubactions&logoColor=white)
+
+## GitHub stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ANSHUL-REAL&amp;theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ANSHUL-REAL&amp;theme=github" alt="GitHub contribution statistics for Anshul Nautiyal" width="300">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ANSHUL-REAL&amp;theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ANSHUL-REAL&amp;theme=github" alt="Top languages by commit count" width="300">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ANSHUL-REAL&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=6885A8&amp;fire=6885A8">
+  <img src="https://streak-stats.demolab.com/?user=ANSHUL-REAL&amp;theme=default&amp;hide_border=true&amp;ring=58708D&amp;fire=58708D" alt="GitHub contribution streak" width="440">
+</picture>
+
+</div>
 
 <details>
 <summary>Contribution calendar animation</summary>
