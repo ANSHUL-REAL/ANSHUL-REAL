@@ -10,7 +10,7 @@ Open to    Internships and open source
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3B526F?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshul-nautiyal-42760236b/) [![Email](https://img.shields.io/badge/Email-69515A?style=flat-square&logo=gmail&logoColor=white)](mailto:anshulnautiyal51@gmail.com) [![GitHub repos](https://img.shields.io/badge/GitHub%20repos-394451?style=flat-square&logo=github&logoColor=white)](https://github.com/ANSHUL-REAL?tab=repositories)
 
-[Featured projects](#featured-projects) · [Open source](#open-source) · [GitHub stats](#github-stats)
+[Featured projects](#featured-projects) · [Open source](#open-source) · [Tech stack](#tech-stack) · [GitHub stats](#github-stats)
 
 ## Featured projects
 
@@ -26,9 +26,13 @@ In my benchmark of **1,224 questions from 334 papers**, TrialTrace scored **76.8
 
 ### Sentri
 
-**Android safety and privacy prototype**, co-built with Pranav Ajit for the iQOO Builders Cup. Sentri combines check-in reminders, UPI QR previews, suspicious-link review, and an experimental on-device room scan.
+**Android safety and privacy prototype.** Sentri brings together check-in reminders, UPI QR previews, suspicious-link review, and an experimental on-device room scan.
 
 [Product demo](https://anshul-real.github.io/sentri-website/) · [Signed Android build](https://github.com/ANSHUL-REAL/sentri/releases/tag/v3.8.1) · [Source](https://github.com/ANSHUL-REAL/sentri)
+
+[![Sentri Android screenshots showing the safety toolkit, Journey Guardian check-in, and UPI QR preview](assets/sentri-screens.webp)](https://anshul-real.github.io/sentri-website/)
+
+I documented the [prototype test results](https://github.com/ANSHUL-REAL/sentri/blob/main/Sentri-3.8-Review.md), including a signed-build emulator check and a 29-photo benchmark for the room scan.
 
 ## Open source
 
@@ -58,14 +62,25 @@ I’ve also submitted patches to [Apache DataFusion](https://github.com/apache/d
 
 ## Tech stack
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-344760?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-344760?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-344760?style=flat-square&logo=javascript&logoColor=white) ![Go](https://img.shields.io/badge/Go-344760?style=flat-square&logo=go&logoColor=white)
+### Languages
 
-**Web & backend**
-![React](https://img.shields.io/badge/React-3B4F4A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-3B4F4A?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3B4F4A?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3B4F4A?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-344760?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-344760?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-344760?style=flat-square&logo=javascript&logoColor=white) ![Go](https://img.shields.io/badge/Go-344760?style=flat-square&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-344760?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-344760?style=flat-square&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-344760?style=flat-square&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-344760?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-344760?style=flat-square&logo=css&logoColor=white)
 
-**AI & tooling**
-![PyTorch](https://img.shields.io/badge/PyTorch-505065?style=flat-square&logo=pytorch&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-505065?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-505065?style=flat-square&logo=githubactions&logoColor=white)
+### Frameworks & libraries
+
+![React](https://img.shields.io/badge/React-3B4F4A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-3B4F4A?style=flat-square&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-3B4F4A?style=flat-square&logo=vuedotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-3B4F4A?style=flat-square&logo=angular&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-3B4F4A?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3B4F4A?style=flat-square&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-3B4F4A?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-3B4F4A?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-3B4F4A?style=flat-square&logo=django&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3B4F4A?style=flat-square&logo=tailwindcss&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-3B4F4A?style=flat-square&logo=threedotjs&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-3B4F4A?style=flat-square&logo=socketdotio&logoColor=white)
+
+### Data & AI
+
+![PyTorch](https://img.shields.io/badge/PyTorch-505065?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-505065?style=flat-square&logo=tensorflow&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-505065?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-505065?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-505065?style=flat-square&logo=scikitlearn&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-505065?style=flat-square&logo=mlflow&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-505065?style=flat-square&logo=apacheairflow&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-505065?style=flat-square&logo=apachekafka&logoColor=white)
+
+### Databases & backend services
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-564B59?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-564B59?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-564B59?style=flat-square&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-564B59?style=flat-square&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-564B59?style=flat-square&logo=firebase&logoColor=white) ![Apache Cassandra](https://img.shields.io/badge/Apache%20Cassandra-564B59?style=flat-square&logo=apachecassandra&logoColor=white)
+
+### Cloud & tooling
+
+![Docker](https://img.shields.io/badge/Docker-4B503E?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-4B503E?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-4B503E?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-4B503E?style=flat-square&logo=linux&logoColor=white) ![npm](https://img.shields.io/badge/npm-4B503E?style=flat-square&logo=npm&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-4B503E?style=flat-square&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-4B503E?style=flat-square&logo=cloudflare&logoColor=white) ![Render](https://img.shields.io/badge/Render-4B503E?style=flat-square&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-4B503E?style=flat-square&logo=netlify&logoColor=white)
 
 ## GitHub stats
 
