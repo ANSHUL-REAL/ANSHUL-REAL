@@ -1,4 +1,4 @@
-name: Refresh profile pull requests
+name: Refresh profile activity
 
 on:
   schedule:
@@ -17,18 +17,18 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Update merged pull requests
+      - name: Update activity and upstream merges
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/scripts/refresh_profile.py
       - name: Publish changes
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md assets/activity.svg; then
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "Refresh recent upstream merges"
+          git add README.md assets/activity.svg
+          git commit -m "Refresh GitHub activity"
           git pull --rebase origin main
           git push origin HEAD:main
