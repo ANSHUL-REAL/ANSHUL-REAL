@@ -2,7 +2,7 @@
 
 I’m Anshul. My idea of a “quick sanity check” is [1,224 questions across 334 papers](https://anshul-real.github.io/TrialTrace/#/benchmark).
 
-I’m a **full stack developer** and student focused on **AI engineering**. For TrialTrace, I built the retrieval pipeline and the interface that lets you check an answer against the original paper.
+I’m a **full stack developer** and student focused on **AI engineering**. Most days you’ll find me writing Python. When I start wondering where all the RAM went, you’ll find me [digging through C++](https://github.com/OpenNMT/CTranslate2/pull/2253).
 
 **Open to internships** · [Email](mailto:anshulnautiyal51@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anshul-nautiyal-42760236b/) · [X @realanshull](https://x.com/realanshull) · [Repositories](https://github.com/ANSHUL-REAL?tab=repositories)
 
