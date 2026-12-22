@@ -1,69 +1,44 @@
-<h1>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ANSHUL-REAL/ANSHUL-REAL/main/assets/profile-dark.webp">
-    <img src="assets/profile-light.webp" alt="Anshul Nautiyal | AI systems, developer tools and open source" width="100%">
-  </picture>
-</h1>
+# Hi, I’m Anshul.
 
-I’m a developer in Hyderabad building applied AI systems and tools for developers. My upstream work spans inference runtimes, data processing, and developer infrastructure.
+I’m a developer in Hyderabad. I built TrialTrace to follow an AI-generated answer back to the paper it came from. I also build developer tools and send patches upstream.
 
-[Projects](#featured-projects) · [Open source](#open-source-contributions) · [LinkedIn](https://www.linkedin.com/in/anshul-nautiyal-42760236b/) · [Email](mailto:anshulnautiyal51@gmail.com)
+[Email](mailto:anshulnautiyal51@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anshul-nautiyal-42760236b/) · [Repositories](https://github.com/ANSHUL-REAL?tab=repositories)
 
-## Featured projects
+## TrialTrace
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://anshul-real.github.io/TrialTrace/#/film"><img src="assets/trialtrace.webp" width="600" alt="Watch the TrialTrace demo film"></a></td>
-    <td width="50%"><a href="https://anshul-real.github.io/sentri-website/"><img src="assets/sentri.webp" width="600" alt="Explore Sentri and see the Android prototype"></a></td>
-  </tr>
-</table>
+**Solo personal project, built in my own time.** TrialTrace is a research workspace for comparing clinical trials. You can open the exact passage behind an answer, check it against the original paper, and export your review with citations.
 
-### TrialTrace · Evidence review for clinical research
+[Open the workspace](https://anshul-real.github.io/TrialTrace/#/workspace) · [Read the benchmark](https://anshul-real.github.io/TrialTrace/#/benchmark) · [Source and architecture](https://github.com/ANSHUL-REAL/TrialTrace)
 
-Compare trials, trace model predictions to the passages behind them, and export a cited review. TrialTrace uses SelfGraph and HydraDB to link passages, study groups, and terms across papers.
+[![TrialTrace benchmark showing results for TrialTrace, vector retrieval, and the section-aware baseline across 1,224 questions](assets/trialtrace-benchmark.webp)](https://anshul-real.github.io/TrialTrace/#/benchmark)
 
-On **1,224 benchmark questions from 334 papers**, TrialTrace reached **76.88% answer accuracy** versus **60.05%** for MiniLM vector retrieval. Both methods supplied three passages from the same paper to the same local Qwen3 4B model.
+In my benchmark of **1,224 questions from 334 papers**, TrialTrace scored **76.88%** answer accuracy and the MiniLM vector baseline scored **60.05%**. Both used the same local Qwen3 4B model and received three passages per question.
 
-[Interactive workspace](https://anshul-real.github.io/TrialTrace/#/workspace) · [Benchmark](https://anshul-real.github.io/TrialTrace/#/benchmark) · [Source](https://github.com/ANSHUL-REAL/TrialTrace)
+## Open source
 
-### Sentri · On-device Android safety prototype
+**Latest upstream merges** · Updated daily from GitHub Actions.
 
-Co-built with **Pranav Ajit** for the iQOO Builders Cup. Sentri brings together local check-in reminders, UPI QR previews, suspicious-link review, and an experimental room scan. The repo includes a signed Android build and a write-up of the prototype tests.
+<!-- recent-merges:start -->
+- [johnkerl/miller #2454](https://github.com/johnkerl/miller/pull/2454) · Sort keys inside arrays in recursive sort-within-records · Dec 21, 2026
+- [OpenNMT/CTranslate2 #2253](https://github.com/OpenNMT/CTranslate2/pull/2253) · Add an explicit API to clear the CPU allocator cache · Dec 19, 2026
+- [johnkerl/miller #2413](https://github.com/johnkerl/miller/pull/2413) · Avoid composite-key collisions in grouped operations and joins · Dec 17, 2026
+<!-- recent-merges:end -->
 
-[Product demo](https://anshul-real.github.io/sentri-website/) · [Android release](https://github.com/ANSHUL-REAL/sentri/releases/tag/v3.8.1) · [Source](https://github.com/ANSHUL-REAL/sentri)
+A few earlier fixes I’m glad landed include [Deepnote’s Jupyter Markdown export](https://github.com/deepnote/deepnote/pull/431), [psutil’s SunOS disk I/O cleanup](https://github.com/giampaolo/psutil/pull/2926), and [Kong’s CLI config overrides](https://github.com/alecthomas/kong/pull/633).
 
-## Open-source contributions
+I’ve also submitted patches to [Apache DataFusion](https://github.com/apache/datafusion/pull/28460) and [Hugging Face Accelerate](https://github.com/huggingface/accelerate/pull/4672).
 
-### Merged upstream
+[Browse all my public pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AANSHUL-REAL&type=pullrequests)
 
-| Project | Contribution | Pull request |
-| --- | --- | --- |
-| **CTranslate2** | Added a C++ API to release idle CPU allocator buffers. | [#2253](https://github.com/OpenNMT/CTranslate2/pull/2253) |
-| **Miller** | Extended recursive key sorting to objects inside arrays. | [#2454](https://github.com/johnkerl/miller/pull/2454) |
-| **Miller** | Prevented composite-key collisions in grouped operations and joins. | [#2413](https://github.com/johnkerl/miller/pull/2413) |
-| **Deepnote** | Corrected Jupyter export so Markdown cells omit execution counts. | [#431](https://github.com/deepnote/deepnote/pull/431) |
-| **psutil** | Fixed cleanup on the SunOS disk I/O error path. | [#2926](https://github.com/giampaolo/psutil/pull/2926) |
-| **Kong** | Allowed Go CLI configuration to override invalid defaults. | [#633](https://github.com/alecthomas/kong/pull/633) |
+## Other projects
 
-<details>
-<summary><strong>Recent upstream submissions</strong></summary>
-
-- **Apache DataFusion** — accept unsigned 64-bit counts in three SQL string functions. [#28460](https://github.com/apache/datafusion/pull/28460)
-- **Hugging Face Accelerate** — preserve compiled parallel models during weight export. [#4672](https://github.com/huggingface/accelerate/pull/4672)
-- **OpenLIT** — surface Python instrumentation CLI launch failures. [#2326](https://github.com/openlit/openlit/pull/2326)
-- **T3 Code** — limit concurrent workspace searches when resolving chat file links. [#61120](https://github.com/pingdotgg/t3code/pull/61120)
-
-</details>
-
-[All merged public PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AANSHUL-REAL+is%3Amerged&type=pullrequests) · [All public PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AANSHUL-REAL&type=pullrequests)
-
-## More projects
-
-- **[moneypath](https://github.com/ANSHUL-REAL/moneypath)** · Static analysis CLI for reviewing payment integration logic. [npm package](https://www.npmjs.com/package/moneypath)
-- **[Gitlyze](https://github.com/ANSHUL-REAL/gitlyze)** · Turns ESLint findings from a public JavaScript repo into a readable code-quality report. [Live app](https://gitlyze-nine.vercel.app/)
-- **[FlowLang](https://github.com/ANSHUL-REAL/FlowLang)** · Browser-based language lab with an inspectable lexer, parser, and interpreter. [Playground](https://flow-lang.vercel.app/)
-- **[WA Canvas](https://github.com/ANSHUL-REAL/wa-canvas)** · Browser extension with local themes, privacy controls, and accessibility options for WhatsApp Web.
-- **[OnChainIn](https://github.com/ANSHUL-REAL/OnChainIn)** · Event operations with Cardano-verified attendance and certificates. [IndiaCodex submission](https://github.com/IndiaCodex/IndiaCodex-2026/pull/10)
+| Project | What I built |
+| --- | --- |
+| [Sentri](https://github.com/ANSHUL-REAL/sentri) | An Android safety and privacy prototype I co-built with Pranav Ajit for the iQOO Builders Cup. [Demo and signed build](https://anshul-real.github.io/sentri-website/) |
+| [moneypath](https://github.com/ANSHUL-REAL/moneypath) | A CLI that checks payment integration code. [npm](https://www.npmjs.com/package/moneypath) |
+| [Gitlyze](https://github.com/ANSHUL-REAL/gitlyze) | Paste a public JavaScript repo URL and get a readable ESLint report. [Live app](https://gitlyze-nine.vercel.app/) |
+| [FlowLang](https://github.com/ANSHUL-REAL/FlowLang) | A browser playground where you can inspect a small language’s tokens, syntax tree, and output. [Playground](https://flow-lang.vercel.app/) |
+| [WA Canvas](https://github.com/ANSHUL-REAL/wa-canvas) | A browser extension with local themes, privacy controls, and accessibility options for WhatsApp Web. |
 
 <details>
 <summary>Contribution calendar animation</summary>
