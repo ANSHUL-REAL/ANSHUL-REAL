@@ -76,9 +76,9 @@ I’m a **full stack developer** and student focused on **AI engineering**. Most
 <summary>Latest upstream merges</summary>
 
 <!-- recent-merges:start -->
+- [apache/datafusion #28460](https://github.com/apache/datafusion/pull/28460) · fix: accept UInt64 counts in left, right, and substr\_index · Dec 23, 2026
+- [zim-desktop-wiki/zim-desktop-wiki #3112](https://github.com/zim-desktop-wiki/zim-desktop-wiki/pull/3112) · Preserve literal trailing hashes in Markdown headings · Dec 23, 2026
 - [zim-desktop-wiki/zim-desktop-wiki #3105](https://github.com/zim-desktop-wiki/zim-desktop-wiki/pull/3105) · Fix Quick Note title truncation around equals signs · Dec 22, 2026
-- [johnkerl/miller #2454](https://github.com/johnkerl/miller/pull/2454) · Sort keys inside arrays in recursive sort-within-records · Dec 21, 2026
-- [OpenNMT/CTranslate2 #2253](https://github.com/OpenNMT/CTranslate2/pull/2253) · Add an explicit API to clear the CPU allocator cache · Dec 19, 2026
 <!-- recent-merges:end -->
 
 </details>
@@ -86,9 +86,9 @@ I’m a **full stack developer** and student focused on **AI engineering**. Most
 ## GitHub activity
 
 <!-- stats:start -->
-![Contributions 647, Current streak 10 days, Best streak 13 days, Pull requests 35, Upstream merges 11, Issues opened 33](assets/activity.svg)
+![Contributions 654, Current streak 12 days, Best streak 13 days, Pull requests 36, Upstream merges 13, Issues opened 33](assets/activity.svg)
 
-Updated 23 Dec 2026 · PR and issue totals cover all public activity.
+Updated 24 Dec 2026 · PR and issue totals cover all public activity.
 <!-- stats:end -->
 
 [Pull requests](https://github.com/search?q=author%3AANSHUL-REAL+is%3Apr+is%3Apublic&type=pullrequests) · [Upstream merges](https://github.com/search?q=author%3AANSHUL-REAL+is%3Apr+is%3Amerged+is%3Apublic+-user%3AANSHUL-REAL&type=pullrequests) · [Issues](https://github.com/search?q=author%3AANSHUL-REAL+is%3Aissue+is%3Apublic&type=issues)
