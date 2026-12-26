@@ -1,0 +1,100 @@
+[
+  {
+    "url": "https://github.com/apache/datafusion/pull/28460",
+    "name": "Apache DataFusion",
+    "number": 28460,
+    "description": "Enabled three SQL string functions to accept unsigned 64-bit counts.",
+    "merged": "2026-12-23"
+  },
+  {
+    "url": "https://github.com/OpenNMT/CTranslate2/pull/2253",
+    "name": "CTranslate2",
+    "number": 2253,
+    "description": "Added a C++ API to release unused CPU buffers while keeping active ones intact.",
+    "merged": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/openlit/openlit/pull/2369",
+    "name": "OpenLIT",
+    "number": 2369,
+    "description": "Stopped the Python SDK from reporting evaluation scores without a valid trace and span.",
+    "merged": "2026-12-25"
+  },
+  {
+    "url": "https://github.com/openlit/openlit/pull/2326",
+    "name": "OpenLIT",
+    "number": 2326,
+    "description": "Made the instrumentation CLI report launch failures.",
+    "merged": "2026-12-25"
+  },
+  {
+    "url": "https://github.com/zim-desktop-wiki/zim-desktop-wiki/pull/3112",
+    "name": "Zim Desktop Wiki",
+    "number": 3112,
+    "description": "Preserved literal trailing hash signs in Markdown headings.",
+    "merged": "2026-12-23"
+  },
+  {
+    "url": "https://github.com/zim-desktop-wiki/zim-desktop-wiki/pull/3105",
+    "name": "Zim Desktop Wiki",
+    "number": 3105,
+    "description": "Fixed Quick Note titles getting cut off at equals signs.",
+    "merged": "2026-12-22"
+  },
+  {
+    "url": "https://github.com/johnkerl/miller/pull/2454",
+    "name": "Miller",
+    "number": 2454,
+    "description": "Extended recursive key sorting to records nested inside arrays.",
+    "merged": "2026-12-21"
+  },
+  {
+    "url": "https://github.com/johnkerl/miller/pull/2413",
+    "name": "Miller",
+    "number": 2413,
+    "description": "Fixed composite key collisions that could group or join unrelated records.",
+    "merged": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/alecthomas/kong/pull/633",
+    "name": "Kong",
+    "number": 633,
+    "description": "Allowed configuration values to override invalid defaults.",
+    "merged": "2026-08-24"
+  },
+  {
+    "url": "https://github.com/deepnote/deepnote/pull/431",
+    "name": "Deepnote",
+    "number": 431,
+    "description": "Removed execution counts from Markdown cells in Jupyter exports.",
+    "merged": "2026-08-13"
+  },
+  {
+    "url": "https://github.com/giampaolo/psutil/pull/2926",
+    "name": "psutil",
+    "number": 2926,
+    "description": "Fixed resource cleanup after disk I/O errors on SunOS.",
+    "merged": "2026-08-05"
+  },
+  {
+    "url": "https://github.com/JannisHeydemann/tuiLibCpp/pull/34",
+    "name": "tuiLibCpp",
+    "number": 34,
+    "description": "Restored native builds after a font module rename.",
+    "merged": "2026-07-28"
+  },
+  {
+    "url": "https://github.com/JannisHeydemann/tuiLibCpp/pull/26",
+    "name": "tuiLibCpp",
+    "number": 26,
+    "description": "Added a VS Code debugging configuration for the demo.",
+    "merged": "2026-07-24"
+  },
+  {
+    "url": "https://github.com/boscorat/openstan/pull/123",
+    "name": "OpenStan",
+    "number": 123,
+    "description": "Fixed project name change notifications for existing projects.",
+    "merged": "2026-07-23"
+  }
+]

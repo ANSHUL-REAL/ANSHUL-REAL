@@ -1,0 +1,68 @@
+{
+  "featured": [
+    "https://github.com/apache/datafusion/pull/28460",
+    "https://github.com/OpenNMT/CTranslate2/pull/2253",
+    "https://github.com/openlit/openlit/pull/2369"
+  ],
+  "exclude": [
+    "https://github.com/IndiaCodex/IndiaCodex-2026/pull/10"
+  ],
+  "descriptions": {
+    "https://github.com/apache/datafusion/pull/28460": [
+      "Apache DataFusion",
+      "Enabled three SQL string functions to accept unsigned 64-bit counts."
+    ],
+    "https://github.com/OpenNMT/CTranslate2/pull/2253": [
+      "CTranslate2",
+      "Added a C++ API to release unused CPU buffers while keeping active ones intact."
+    ],
+    "https://github.com/openlit/openlit/pull/2369": [
+      "OpenLIT",
+      "Stopped the Python SDK from reporting evaluation scores without a valid trace and span."
+    ],
+    "https://github.com/johnkerl/miller/pull/2413": [
+      "Miller",
+      "Fixed composite key collisions that could group or join unrelated records."
+    ],
+    "https://github.com/giampaolo/psutil/pull/2926": [
+      "psutil",
+      "Fixed resource cleanup after disk I/O errors on SunOS."
+    ],
+    "https://github.com/openlit/openlit/pull/2326": [
+      "OpenLIT",
+      "Made the instrumentation CLI report launch failures."
+    ],
+    "https://github.com/deepnote/deepnote/pull/431": [
+      "Deepnote",
+      "Removed execution counts from Markdown cells in Jupyter exports."
+    ],
+    "https://github.com/johnkerl/miller/pull/2454": [
+      "Miller",
+      "Extended recursive key sorting to records nested inside arrays."
+    ],
+    "https://github.com/alecthomas/kong/pull/633": [
+      "Kong",
+      "Allowed configuration values to override invalid defaults."
+    ],
+    "https://github.com/zim-desktop-wiki/zim-desktop-wiki/pull/3112": [
+      "Zim Desktop Wiki",
+      "Preserved literal trailing hash signs in Markdown headings."
+    ],
+    "https://github.com/zim-desktop-wiki/zim-desktop-wiki/pull/3105": [
+      "Zim Desktop Wiki",
+      "Fixed Quick Note titles getting cut off at equals signs."
+    ],
+    "https://github.com/boscorat/openstan/pull/123": [
+      "OpenStan",
+      "Fixed project name change notifications for existing projects."
+    ],
+    "https://github.com/JannisHeydemann/tuiLibCpp/pull/34": [
+      "tuiLibCpp",
+      "Restored native builds after a font module rename."
+    ],
+    "https://github.com/JannisHeydemann/tuiLibCpp/pull/26": [
+      "tuiLibCpp",
+      "Added a VS Code debugging configuration for the demo."
+    ]
+  }
+}
