@@ -76,9 +76,9 @@ I’m a **full stack developer** and student focused on **AI engineering**. Most
 <summary>Latest upstream merges</summary>
 
 <!-- recent-merges:start -->
+- [openlit/openlit #2326](https://github.com/openlit/openlit/pull/2326) · fix(python-sdk): report instrumentation CLI launch failures · Dec 25, 2026
 - [openlit/openlit #2369](https://github.com/openlit/openlit/pull/2369) · fix(python-sdk): reject evaluation scores without a valid span context · Dec 25, 2026
 - [apache/datafusion #28460](https://github.com/apache/datafusion/pull/28460) · fix: accept UInt64 counts in left, right, and substr\_index · Dec 23, 2026
-- [zim-desktop-wiki/zim-desktop-wiki #3112](https://github.com/zim-desktop-wiki/zim-desktop-wiki/pull/3112) · Preserve literal trailing hashes in Markdown headings · Dec 23, 2026
 <!-- recent-merges:end -->
 
 </details>
@@ -86,9 +86,9 @@ I’m a **full stack developer** and student focused on **AI engineering**. Most
 ## GitHub activity
 
 <!-- stats:start -->
-![Contributions 657, Current streak 13 days, Best streak 13 days, Pull requests 37, Upstream merges 14, Issues opened 34](assets/activity.svg)
+![Contributions 660, Current streak 13 days, Best streak 13 days, Pull requests 38, Upstream merges 15, Issues opened 34](assets/activity.svg)
 
-Updated 25 Dec 2026 · PR and issue totals cover all public activity.
+Updated 26 Dec 2026 · PR and issue totals cover all public activity.
 <!-- stats:end -->
 
 [Pull requests](https://github.com/search?q=author%3AANSHUL-REAL+is%3Apr+is%3Apublic&type=pullrequests) · [Upstream merges](https://github.com/search?q=author%3AANSHUL-REAL+is%3Apr+is%3Amerged+is%3Apublic+-user%3AANSHUL-REAL&type=pullrequests) · [Issues](https://github.com/search?q=author%3AANSHUL-REAL+is%3Aissue+is%3Apublic&type=issues)
