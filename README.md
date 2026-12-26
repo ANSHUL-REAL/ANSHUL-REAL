@@ -94,7 +94,7 @@ I’m a **full stack developer** and student focused on **AI engineering**. Most
 ## GitHub activity
 
 <!-- stats:start -->
-![Contributions 660, Current streak 10 days, Best streak 13 days, Pull requests 38, Upstream merges 15, Issues opened 34, Last 30 days 79 contributions](assets/activity.svg?v=5524ed11ddbf)
+![Contributions 661, Current streak 14 days, Best streak 14 days, Pull requests 38, Upstream merges 15, Issues opened 34, Last 30 days 80 contributions](assets/activity.svg?v=c0a107532e54)
 
 Through 26 Dec 2026 · Streaks cover the last 365 days. PR and issue counts cover all public activity.
 <!-- stats:end -->
