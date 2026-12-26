@@ -183,7 +183,7 @@ def main():
         raise ValueError("Expected one pair of activity markers")
     before, rest = updated.split(start)
     _, after = rest.split(end)
-    updated = (f"{before}{start}\n![{description}](assets/activity.svg?v={version})\n\n"
+    updated = (f"{before}{start}\n![{description}](https://raw.githubusercontent.com/ANSHUL-REAL/ANSHUL-REAL/main/assets/activity.svg?v={version})\n\n"
                f"Through {days[-1][0]:%d %b %Y} · Streaks cover the last 365 days. PR and issue counts cover all public activity.\n{end}{after}")
     (README.parent / "assets/activity.svg").write_text(graphic, encoding="utf-8", newline="\n")
     (README.parent / "assets/merges.json").write_text(
