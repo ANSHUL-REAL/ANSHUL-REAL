@@ -94,9 +94,9 @@ I’m a **full stack developer** and student focused on **AI engineering**. Most
 ## GitHub activity
 
 <!-- stats:start -->
-![Contributions 665, Current streak 15 days, Best streak 15 days, Pull requests 40, Upstream merges 15, Issues opened 34, Last 30 days 84 contributions](https://raw.githubusercontent.com/ANSHUL-REAL/ANSHUL-REAL/main/assets/activity.svg?v=1c8c26114111)
+![Contributions 670, Current streak 16 days, Best streak 16 days, Pull requests 40, Upstream merges 15, Issues opened 34, Last 30 days 89 contributions](https://raw.githubusercontent.com/ANSHUL-REAL/ANSHUL-REAL/main/assets/activity.svg?v=e0860d23580a)
 
-Through 27 Dec 2026 · Streaks cover the last 365 days. PR and issue counts cover all public activity.
+Through 28 Dec 2026 · Streaks cover the last 365 days. PR and issue counts cover all public activity.
 <!-- stats:end -->
 
 [Pull requests](https://github.com/search?q=author%3AANSHUL-REAL+is%3Apr+is%3Apublic&type=pullrequests) · [Upstream merges](https://github.com/search?q=author%3AANSHUL-REAL+is%3Apr+is%3Amerged+is%3Apublic+-user%3AANSHUL-REAL&type=pullrequests) · [Issues](https://github.com/search?q=author%3AANSHUL-REAL+is%3Aissue+is%3Apublic&type=issues)
