@@ -94,7 +94,7 @@ I’m a **full stack developer** and student focused on **AI engineering**. Most
 ## GitHub activity
 
 <!-- stats:start -->
-![Contributions 677, Current streak 16 days, Best streak 16 days, Pull requests 40, Upstream merges 15, Issues opened 34, Last 30 days 96 contributions](https://raw.githubusercontent.com/ANSHUL-REAL/ANSHUL-REAL/main/assets/activity.svg?v=d6b29488cb36)
+![Contributions 678, Current streak 17 days, Best streak 17 days, Pull requests 41, Upstream merges 15, Issues opened 34, Last 30 days 97 contributions](https://raw.githubusercontent.com/ANSHUL-REAL/ANSHUL-REAL/main/assets/activity.svg?v=4b234a417d86)
 
 Through 29 Dec 2026 · Streaks cover the last 365 days. PR and issue counts cover all public activity.
 <!-- stats:end -->
